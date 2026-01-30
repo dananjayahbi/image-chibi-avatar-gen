@@ -1,0 +1,5 @@
+{
+  "name": "Chibi Pixelize",
+  "description": "Transform your photos into adorable 16-bit chibi pixel art characters using the Gemini 2.5 Flash Image model.",
+  "requestFramePermissions": []
+}
